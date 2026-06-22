@@ -1,0 +1,28 @@
+{
+  "run_id": "run_20260503_161107",
+  "generated_at": "2026-05-03T16:11:07.018164+00:00",
+  "total_analyzed": 700,
+  "errors_skipped": 0,
+  "average_risk_score": 4.4,
+  "high_risk_count": 210,
+  "false_positives": 315,
+  "llm_calls_made": 0,
+  "by_risk_level": {
+    "critical": 105,
+    "high": 105,
+    "medium": 105,
+    "low": 70,
+    "info": 315
+  },
+  "by_attack_type": {
+    "No Threat Detected": 245,
+    "SQL Injection": 70,
+    "Security Misconfiguration": 70,
+    "Cross-Site Scripting (XSS)": 70,
+    "Path Traversal": 70,
+    "Command Injection": 70,
+    "Server-Side Request Forgery": 35,
+    "Open Redirect": 35,
+    "Sensitive Data Exposure": 35
+  }
+}
